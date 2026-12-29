@@ -1,5 +1,12 @@
-streamlit
-ultralytics
-opencv-python-headless
-pillow
+# CPU-only PyTorch: the default Linux wheels bundle CUDA and are far too big for the free tier
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.9.1+cpu
+torchvision==0.24.1+cpu
+# Official Ultralytics build that depends on headless OpenCV (plain "ultralytics" pulls opencv-python)
+ultralytics-opencv-headless==8.4.264
+opencv-python-headless>=4.10,!=4.13.0.90
+streamlit==1.69.0
+lap>=0.5.12
+imageio-ffmpeg>=0.6
 numpy
+pillow
